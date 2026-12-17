@@ -65,7 +65,7 @@ void ADynamicPMCActor::UpdatePMCMesh()
 			if (NumTris != 0)
 			{
 				HullCompute.bPostSimplify = true;
-				HullCompute.MaxTargetFaceCount = NumTris;
+				HullCompute.SimplifyOptions.MaxTargetFaceCount = NumTris;
 			}
 			if (HullCompute.Compute())
 			{
